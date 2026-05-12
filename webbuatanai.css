@@ -1,0 +1,58 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #fff5f0;
+}
+
+header {
+    background: linear-gradient(90deg, #ff3c00, #ff8c00);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background: #b22222;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu, .cart {
+    padding: 30px;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+button {
+    background: #ff3c00;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #cc2f00;
+}

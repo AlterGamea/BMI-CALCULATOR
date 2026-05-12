@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Tinggi badan(cm)</h3>
+    <input type="number" id="Tinggi">
+    <h3>Berat badan(kg)</h3>
+    <input type="number" id="berat">
+    <p></p>
+    <button onclick="HitungBMI()">Hitung</button>
+    <hr>
+    <h3>Hasil : <span id="hasil"></span></h3>
+    <h4 id = "keterangan"></h4>
+    <img id="gambar_status" src="" style="width: 200px; display: none;">
+
+    <script>
+        function HitungBMI(){
+            const tinggiCM = parseFloat(document.getElementById("Tinggi").value);
+            const berat = parseFloat(document.getElementById("berat").value);
+            
+            if(tinggiCM > 0 && berat > 0){
+                const tinggiMTR = tinggiCM / 100;
+                const bmi = berat / (tinggiMTR ** 2);
+                document.getElementById("hasil").innerHTML = bmi.toFixed(1);
+
+            let ket = "";
+            let imgSource = "";
+
+            if( bmi < 18.5){
+                ket = "Kurus";
+                imgSource = "https://i.pinimg.com/736x/3f/48/c5/3f48c5a382c71f19ac36d1685afc9109.jpg";
+            } else if ( bmi >= 18.5 && bmi <= 22.9){
+                ket = "Normal";
+                imgSource = "https://i.pinimg.com/736x/97/bb/f3/97bbf3245c3852259e3fb5c82639438c.jpg";
+            } else if (bmi >= 23.0 && bmi <= 24.9){
+                ket = "Berat badan berlebih";
+                imgSource = "https://i.pinimg.com/736x/04/64/0f/04640faf9e23240785c0c5198ee74ebd.jpg";
+            } else if ( bmi >= 25.0 && bmi <= 29.0){
+                ket = "Obesitas tingkat I"
+                imgSource = "https://i.pinimg.com/736x/dc/de/fd/dcdefdcf546a78b71f63675b31f6fa5c.jpg";
+            } else if (bmi > 30.0){
+                ket = "Obesitas Tingkat II"
+                imgSource = "https://i.pinimg.com/736x/17/65/81/176581909b09f252b95aad6f4d0f7e3f.jpg";
+            }
+            document.getElementById("keterangan").innerHTML = ket;
+            
+            const imgElement = document.getElementById("gambar_status");
+            imgElement.src = imgSource;
+            imgElement.style.display = "block";
+            } else {
+                alert("Masukan angka Valid!");
+            }
+        }
+    </script>
+</body>
+</html>

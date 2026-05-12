@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3 id="Set2"></h3>
+    <script>
+        
+        var dolar = prompt("masukan dolar");
+        var rupiah = 16.801;
+
+        let convert = dolar * rupiah;
+        if(dolar == ""){
+            alert ("Masukan nominal");
+        }
+        else{
+        var element = document.getElementById('Set2');
+        element.innerHTML = convert;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="Set1"></h1>
+    <script>
+        let Nama = prompt("Masukan Nama");
+        let kota = prompt("Asal Kota?");
+        let Tahun_Lahir = prompt("Tahun Kelahiran");
+        let tahun_sekarang = 2026;
+        let umur = tahun_sekarang - Tahun_Lahir
+
+        var element = document.getElementById('Set1');
+        element.innerHTML = `Senang bertemu dengan mu ${Nama} dari kota ${kota}, sekarang umur mu ${umur} tahun`;
+    </script>
+</body>
+</html>

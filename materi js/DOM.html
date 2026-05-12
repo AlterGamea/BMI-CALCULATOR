@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .Deskripsi {
+            color: greenyellow;
+            font-size: 19px;
+        }
+        #btn-ubah {
+            font-size: 25px;
+            width: 500px;
+            height: 35px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="judul-utama">selamat datang di kelas RPL</h1>
+    <p class = "Deskripsi">ini adalah paragraf pertama yang akan kita ubah</p>
+    <button id = "btn-ubah" onclick="ubahtext()">swicth</button>
+
+    <script>
+
+        function ubahtext(){
+        //mengambil element/tag nya
+        let judul = document.getElementById("judul-utama");
+        let tombol = document.getElementById("btn-ubah");
+        //mengubah element
+        judul.innerHTML = "<u>Belajar DOM Java Script sangat Menyenangkan!!</u>";
+        judul.style.color = "blue";
+        judul.style.fontSize = "36px";
+        tombol.innerText = "mentok";
+        tombol.style.backgroundColor = "red";
+        }
+    </script>
+</body>
+</html>
